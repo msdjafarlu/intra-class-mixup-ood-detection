@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+conda-env/
+*.env
+
+# Kaggle / Colab outputs
+/kaggle/
+/content/
+compute_vision_2_runs/
+runs/
+outputs/
+artifacts/
+wandb/
+
+# Datasets
+data/
+datasets/
+torchvision_datasets/
+
+# Large generated artifacts
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Keep release notes and result docs
+!results/README.md
+!scripts/create_release_notes.md

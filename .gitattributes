@@ -1,0 +1,6 @@
+*.ipynb filter=nbstripout diff=ipynb
+*.pdf binary
+*.zip binary
+*.pt binary
+*.pth binary
+*.ckpt binary
